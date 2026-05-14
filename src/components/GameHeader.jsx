@@ -1,7 +1,7 @@
-export default function GameHeader({ score, moves, onReset}) {
+export default function GameHeader({ score, moves, onReset }) {
   return (
     <div className="game-header">
-      <h1>🎮 Memory Card Game</h1>
+      <h1>🎮 Memory Jogger</h1>
       <div className="stats">
         <div className="stat-item">
           <span className="stat-label">Score:</span>
@@ -15,7 +15,9 @@ export default function GameHeader({ score, moves, onReset}) {
         </div>
       </div>
 
-      <button className="reset-btn" onClick={onReset}>New Game</button>
+      <button className="reset-btn" onClick={onReset}>
+        New Game
+      </button>
     </div>
   );
 }
